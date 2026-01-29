@@ -1,0 +1,11 @@
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\bin\Debug\MealOrderFinal.exe.config
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\bin\Debug\MealOrderFinal.exe
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\bin\Debug\MealOrderFinal.pdb
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.Form1.resources
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.Properties.Resources.resources
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.csproj.GenerateResource.cache
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.exe
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.pdb
+C:\Users\ACT-STUDENT\Desktop\MealOrderFinal\MealOrderFinal\obj\Debug\MealOrderFinal.exe.config
